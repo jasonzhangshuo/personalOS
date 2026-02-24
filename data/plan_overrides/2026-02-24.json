@@ -1,0 +1,63 @@
+{
+  "date": "2026-02-24",
+  "overrides": [
+    {
+      "task_id": "md_2026-02-24_4",
+      "new_start": "20:30",
+      "new_end": "21:00",
+      "reason": "今天要早到公司，所以现在就要准备收拾出发",
+      "source": "schedule_window_postpone",
+      "updated_at": "2026-02-24T08:27:19+08:00"
+    },
+    {
+      "task_id": "md_2026-02-24_6",
+      "new_start": "18:30",
+      "new_end": "20:00",
+      "reason": "公司周会",
+      "source": "schedule_window_postpone",
+      "updated_at": "2026-02-24T15:39:16+08:00"
+    },
+    {
+      "task_id": "md_2026-02-24_9",
+      "new_start": "17:00",
+      "new_end": "20:00",
+      "reason": "公司周会要开会",
+      "source": "schedule_window_postpone",
+      "updated_at": "2026-02-24T15:39:03+08:00"
+    },
+    {
+      "task_id": "md_2026-02-24_12",
+      "new_start": "18:00",
+      "new_end": "19:00",
+      "reason": "我先完成半山的内容输出再做这个",
+      "source": "schedule_window_postpone",
+      "updated_at": "2026-02-24T17:29:25+08:00"
+    }
+  ],
+  "ad_hoc_tasks": [
+    {
+      "task_id": "ad_hoc_2026-02-24_1",
+      "label": "调试测试动态规划工具",
+      "start": "11:48",
+      "end": "11:58",
+      "minutes": 10,
+      "done": false
+    },
+    {
+      "task_id": "ad_hoc_2026-02-24_2",
+      "label": "临时休息",
+      "start": "13:30",
+      "end": "14:00",
+      "minutes": 30,
+      "done": false
+    },
+    {
+      "task_id": "ad_hoc_2026-02-24_3",
+      "label": "公司周会",
+      "start": "15:38",
+      "end": "16:38",
+      "minutes": 60,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# 只用 Cursor，忽略其他 IDE/工具 的目录
+.trae/
+.windsurf/
+.kiro/
+
+# 系统与本地
+.DS_Store
+*.log
+
+# 构建与虚拟环境
+pomodoro/dist/
+pomodoro/build/
+**/.venv/

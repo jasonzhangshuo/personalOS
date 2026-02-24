@@ -1,0 +1,8 @@
+# macOS 菜单栏番茄钟（Flow 式）
+rumps>=0.4.0
+websockets>=10.0
+PyObjC>=9.0
+# 打包时额外安装：pip install py2app
+
+# 本地菜单 UI 自动化测试（可选）
+macuitest>=0.7.0

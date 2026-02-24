@@ -1,0 +1,16 @@
+---
+description: 今日计划与执行数据流以规范文档为唯一对齐依据
+alwaysApply: false
+globs: ["**/pomodoro/**", "**/data/**", "**/docs/今日计划*.md"]
+---
+
+# 今日计划 / 执行 / 数据流 对齐规则
+
+凡涉及以下任一项时，以 **`docs/今日计划-执行优先业务规范.md`** 为唯一对齐文档，先读再改：
+
+- 计划来源与优先级（tomorrow_plan / mock / env）
+- 事件日志落盘路径与字段（task_events.jsonl、event_type、break、reason）
+- 日汇总路径与读者（daily_summary、谁写谁读）
+- 任务状态、时间偏差判定、推荐规则
+
+变更数据流或“谁读谁写”时，同步更新该规范与 `data/README.md`（及 `data/daily_summary/README.md`），保持文档与实现一致。

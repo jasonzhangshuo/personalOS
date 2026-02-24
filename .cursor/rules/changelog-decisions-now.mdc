@@ -1,0 +1,25 @@
+---
+description: 强制维护 CHANGELOG-RUNNING / DECISIONS / NOW 三份治理文档
+alwaysApply: true
+---
+
+# CHANGELOG / DECISIONS / NOW 治理规则
+
+完成改动后，默认同步更新以下文档（无需用户重复提醒）：
+
+- `CHANGELOG-RUNNING.md`：记录“实际做了什么”（修复、重构、脚本、配置变更）。
+- `DECISIONS.md`：记录“为什么这样做”（决策、原因、影响、备选方案取舍）。
+- `NOW.md`：记录“当前状态”（目标、风险、下一步 1-3 项、恢复入口）。
+
+## 更新时机
+
+- 代码/配置/脚本有实质改动：更新 `CHANGELOG-RUNNING.md`
+- 方案、架构、流程发生取舍：更新 `DECISIONS.md`
+- 当前重点、风险、下一步变化：更新 `NOW.md`
+
+## 执行约束
+
+- **先冒烟再落文档**：每次代码/配置有实质修改后，先运行项目冒烟测试（如 `pomodoro/run_tests.py` 或本次改动相关用例），通过后再写入 `CHANGELOG-RUNNING.md` / `DECISIONS.md` / `NOW.md`，避免文档与已坏状态同步。
+- 单一事实入口：当前状态只写在 `NOW.md`，不要在多个文档维护重复“当前结论”。
+- 简洁可追溯：每条记录包含日期与关键词，能定位到对应文件/提交。
+- 与归档配合：过时文档移入 `archive/`，不再作为当前实现依据。

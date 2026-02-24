@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+LOG_FILE="$HOME/Library/Logs/PomodoroApp.log"
+mkdir -p "$(dirname "$LOG_FILE")"
+exec >>"$LOG_FILE" 2>&1
+echo "========== $(date '+%Y-%m-%d %H:%M:%S') launch =========="
+cd "/Users/zhangshuo/personalOS"
+# 避免单实例静默退出：每次点击 App 时先清理旧进程再拉起
+"/Users/zhangshuo/personalOS/pomodoro/kill_pomodoro.sh" >/dev/null 2>&1 || true
+export POMODORO_OPEN_SCHEDULE_ON_START=1
+if [[ ! -x "/Users/zhangshuo/personalOS/run_pomodoro.sh" ]]; then
+  osascript -e 'display alert "Pomodoro 启动失败" message "缺少 run_pomodoro.sh 或无执行权限" as critical'
+  exit 1
+fi
+exec "/Users/zhangshuo/personalOS/run_pomodoro.sh"

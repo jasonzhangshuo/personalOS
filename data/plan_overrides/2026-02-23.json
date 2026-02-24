@@ -1,0 +1,21 @@
+{
+  "date": "2026-02-23",
+  "overrides": [
+    {
+      "task_id": "md_2026-02-23_3",
+      "new_start": "17:30",
+      "new_end": "18:30",
+      "reason": "先再次延后，我觉得可能时间不够",
+      "source": "schedule_window_postpone",
+      "updated_at": "2026-02-23T12:29:54+08:00"
+    },
+    {
+      "task_id": "md_2026-02-23_7",
+      "new_start": "20:30",
+      "new_end": "21:30",
+      "reason": "我现在准备休息一会了，待会吃完饭，再自修",
+      "source": "schedule_window_postpone",
+      "updated_at": "2026-02-23T18:47:33+08:00"
+    }
+  ]
+}
